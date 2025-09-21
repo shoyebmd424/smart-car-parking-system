@@ -1,0 +1,17 @@
+server:
+  port: 8088
+
+spring:
+  application:
+    name: Smart car parking
+  datasource:
+    url: jdbc:h2:mem:cardDB
+    username: carParking
+    password: carParking
+    driver-class-name: org.h2.Driver
+
+  h2:
+    console:
+      enabled: true
+
+

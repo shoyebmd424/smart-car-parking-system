@@ -1,0 +1,50 @@
+    🚗 LLD Problem Statement: Car Parking System
+
+Design a system to manage the operations of a multi-level parking lot.
+The parking lot should accommodate different types of vehicles such as bikes,
+ cars, and trucks. Each vehicle type can only park in compatible spots.
+
+The system should support multiple floors,
+each with a set of parking spots that may vary in size and vehicle compatibility.
+
+When a vehicle arrives,
+ the system should allocate an appropriate parking spot and
+  issue a parking ticket with details such as the time of entry.
+   When the vehicle leaves, the system should calculate the total parking
+   fee based on the duration of stay and release the parking spot for future use.
+Accept payment methods (like card, upi, cash).
+The system should also be able to indicate whether the parking lot is full or has
+ available space for a specific vehicle type.
+
+ Functional Dependency
+ The system should support multiple floors.
+ Each floor with a set of parking spots.
+ Leveling based on vehicle size.
+ Spot should be based vehicle type(bikes, cars, and trucks)
+ Issue a parking ticket with details such as the time of entry
+ When the vehicle leaves, the system should calculate the total parking.
+ Fee based on the duration of stay.
+ Accept payment methods (like card, upi, cash).
+ Release the parking spot for future use.
+ System availability(full or available) with floor and level.
+
+ Non dependency
+ Interactive mode - create, delete and update slot
+ Normal mode - all expect interactive mode privileges
+ Track parking details and log (Slj4)
+ Scalable (DB)
+ Code Maintainability
+
+All CRUD
+sport service
+
+ticket service
+exitVehicle
+entryVehicle
+calculateAvailability
+payment service
+doPayment
+vehicle service
+floor service
+
+
